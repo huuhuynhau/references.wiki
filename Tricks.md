@@ -14,3 +14,12 @@ switch -Regex ($numbers){
     }
 }
 ```
+Output:
+```
+23 is Valid number
+45 is Valid number
+567 is Valid number
+123 is Valid number
+23456 is Valid number
+4567890 is Invalid number
+```
