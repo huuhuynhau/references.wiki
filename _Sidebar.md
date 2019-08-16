@@ -1,16 +1,12 @@
 <ul>
   <li>Tools
     <ul>
-      <li>
-        <a href="https://github.com/huuhuynhau/references/wiki/Portable-VSCode-Git-PowerShell-Core">Portable VSCode+Git+PowerShell Core</a>
-      </li>
+      <li><a href="https://github.com/huuhuynhau/references/wiki/Portable-VSCode-Git-PowerShell-Core">Portable VSCode+Git+PowerShell Core</a></li>
     </ul>
   </li>
   <li>Powershell
     <ul>
-      <li>
-        <a href="https://github.com/huuhuynhau/references/wiki/Portable-VSCode-Git-PowerShell-Core">Portable VSCode+Git+PowerShell Core</a>
-      </li>
+      <li><a href="https://github.com/huuhuynhau/references/wiki/Tricks">Tricks</a></li>
     </ul>
   </li>
     <li>Javascript
