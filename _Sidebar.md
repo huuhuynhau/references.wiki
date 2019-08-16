@@ -9,11 +9,9 @@
       <li><a href="https://github.com/huuhuynhau/references/wiki/Tricks">Tricks</a></li>
     </ul>
   </li>
-    <li>Javascript
-        <ul>
-            <li>
-                [Portable VSCode+Git+PowerShell Core](https://github.com/huuhuynhau/references/wiki/Portable-VSCode-Git-PowerShell-Core)
-            </li>
-        </ul>
-    </li>
+  <li>Javascript
+    <ul>
+      <li></li>
+    </ul>
+  </li>
 </ul>
